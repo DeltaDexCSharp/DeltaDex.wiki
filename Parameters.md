@@ -11,3 +11,7 @@
 `ᴰ.ᴱᴸᵀᴬ.removeBorder("WindowTitle", ᴰ.ᴱx.formWidth, ᴰ.ᴱx.formHeight);`
 
 `ᴰ.ᴱx.roundForm(ᴰ.ᴱx.mainForm, ᴰ.ᴱx.formWidth, ᴰ.ᴱx.formHeight, int borderRadius);`
+
+`ᴰ.ᴱx.setBackColor(ᴰ.ᴱx.mainForm, Color color);`
+
+`ᴰ.ᴱx.addBox(Form form, string boxName, int boxWidth, int boxHeight, Color boxBackgroundColor)`

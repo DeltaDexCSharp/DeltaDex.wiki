@@ -9,3 +9,5 @@
 `ᴰ.ᴱx.getFormSize(ᴰ.ᴱx.mainForm);`
 
 `ᴰ.ᴱᴸᵀᴬ.removeBorder("WindowTitle", ᴰ.ᴱx.formWidth, ᴰ.ᴱx.formHeight);`
+
+`ᴰ.ᴱx.roundForm(ᴰ.ᴱx.mainForm, ᴰ.ᴱx.formWidth, ᴰ.ᴱx.formHeight, int borderRadius);`

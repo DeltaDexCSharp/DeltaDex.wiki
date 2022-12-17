@@ -15,3 +15,13 @@
 `ᴰ.ᴱx.setBackColor(ᴰ.ᴱx.mainForm, Color color);`
 
 `ᴰ.ᴱx.addBox(Form form, string boxName, int boxWidth, int boxHeight, Color boxBackgroundColor)`
+
+`ᴰ.ᴱx.moveBox(Form form, int X, int Y, int controlIndex)`
+
+`ᴰ.ᴱx.roundBox(Form form, int controlIndex, int borderRadius)`
+
+`ᴰ.ᴱx.roundObj(Form form, int controlIndex, int internalIndex, int borderRadius)`
+
+`ᴰ.ᴱx.addObjtextTag(Form form, int controlIndex, string labelName, string text, Color labelColor, string font, int fontSize, ContentAlignment textAlignment, bool autosize, int width, int height)`
+
+`ᴰ.ᴱx.setObjLocation(Form form, int controlIndex, int internalIndex, int X, int Y)`

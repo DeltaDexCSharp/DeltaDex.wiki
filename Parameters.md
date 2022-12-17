@@ -1,1 +1,1 @@
-`ᴰ.ᴱx.mouseMovesForm(ᴰ.ᴱx.mainForm);`
+`ᴰ.ᴱx.mouseMovesForm(Form form);`

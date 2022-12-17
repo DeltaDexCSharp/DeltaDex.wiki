@@ -6,5 +6,14 @@ Download the YourProject.zip found under Files in the main branch.
 
 It has needed files already set for using ᴰ.ᴱᴸᵀᴬ ᴰ.ᴱx. [The Optimal Way to Begin using ᴰ.ᴱᴸᵀᴬ ᴰ.ᴱx]
 
+`public static void Initiate()  `    
+
+The first function by default contains the following parameters
+
+`ᴰ.ᴱx.initForm(ᴰ.ᴱx.mainForm, 400, 200, "FormName", "WindowTitle");` Creates, sizes and names the main ᴰ.ᴱx form.      
+`ᴰ.ᴱᴸᵀᴬ.TargetName = "WindowTitle";` in order for certain functions to work ᴰ.ᴱᴸᵀᴬ requires this be matching your WindowTitle
+            
+`ᴰ.ᴱx.Start();` tells your application to startup and is required to start your form via the ᴰ.ᴱx Class.
+
 
 

@@ -25,3 +25,5 @@
 `ᴰ.ᴱx.addObjtextTag(Form form, int controlIndex, string labelName, string text, Color labelColor, string font, int fontSize, ContentAlignment textAlignment, bool autosize, int width, int height)`
 
 `ᴰ.ᴱx.setObjLocation(Form form, int controlIndex, int internalIndex, int X, int Y)`
+
+`objClosesForm(Form form, int controlIndex, int internalIndex)`

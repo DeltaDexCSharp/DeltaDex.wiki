@@ -18,3 +18,7 @@ The first function by default contains the following parameters
 `ᴰ.ᴱᴸᵀᴬ.TargetName = "WindowTitle";` in order for certain functions to work ᴰ.ᴱᴸᵀᴬ requires this be matching your WindowTitle
             
 `ᴰ.ᴱx.Start();` tells your application to startup and is required to start your form via the ᴰ.ᴱx Class.
+
+For now tutorials will not be made there will be multiple YourProject[Level].zip files each containing a further build of MyProject.
+
+The parameters will all be listed as to allow you to learn what you can do yourself.

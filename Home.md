@@ -1,4 +1,5 @@
 Welcome to the DeltaDex[Alpha] Wiki!
+
 [Parameters](https://github.com/DeltaDexCSharp/DeltaDex/wiki/Parameters)
 
 Getting Started:

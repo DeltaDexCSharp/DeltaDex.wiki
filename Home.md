@@ -27,4 +27,4 @@ The parameters will all be listed as to allow you to learn what you can do yours
 
 A better wiki and guide will be created in the future, as well as parameter descriptions.
 
-Note: Using this does not stop you from taking full advantage of .NET also, just adds different options than the usual route.
+Note: Using this does not stop you from taking full advantage of .NET just adds different options than the usual route.

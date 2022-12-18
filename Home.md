@@ -8,6 +8,8 @@ Download the YourProject.zip found under Files in the main branch.
 
 It has needed files already set for using ᴰ.ᴱᴸᵀᴬ ᴰ.ᴱx. [The Optimal Way to Begin using ᴰ.ᴱᴸᵀᴬ ᴰ.ᴱx]
 
+This guide assumes you have downloaded and are starting with the above-mentioned startup files.
+
 `public static void Initiate()  `    
 
 The first function by default contains the following parameters

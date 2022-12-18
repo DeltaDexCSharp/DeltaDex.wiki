@@ -19,6 +19,8 @@ The first function by default contains the following parameters
             
 `ᴰ.ᴱx.Start();` tells your application to startup and is required to start your form via the ᴰ.ᴱx Class.
 
-For now tutorials will not be made there will be multiple YourProject[Level].zip files each containing a further build of MyProject.
+For now tutorials will not be made there will be multiple YourProject[Level].zip files each containing a further build of MyProject.  This is the intention of the MyProject.zip to see the code in action, the very first is a minimal first build example. 
+
+This project is set to have heavy code updates over a long period of time.
 
 The parameters will all be listed as to allow you to learn what you can do yourself.

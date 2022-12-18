@@ -26,3 +26,5 @@ This project is set to have heavy code updates over a long period of time.
 The parameters will all be listed as to allow you to learn what you can do yourself.
 
 A better wiki and guide will be created in the future, as well as parameter descriptions.
+
+Note: Using this does not stop you from taking full advantage of .NET also, just adds different options than the usual route.
